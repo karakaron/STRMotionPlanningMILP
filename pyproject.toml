@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "str-milp"
+version = "0.1"
+description = "MILP encoding of spatiotemporal robustness (STR) of STL tasks and STR-robust motion planning"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "matplotlib", "cvxpy"]  # numpy and cvxpy for the library, scipy and matplotlib for the examples
+
+# The MILP solvers are optional: Gurobi (the default, str_milp.SOLVER) needs a license, SCIP is the free alternative.
+# Install them with `pip install -e ".[solvers]"`, or build the whole conda environment from environment.yml.
+[project.optional-dependencies]
+solvers = ["gurobipy", "pyscipopt"]
+
+# The library is the set of modules at the repository root; `pip install -e .` makes them importable from anywhere,
+# in particular from the scripts in examples/.
+[tool.setuptools]
+py-modules = ["planning", "stl", "str_milp", "robust_semantics", "perturbations"]

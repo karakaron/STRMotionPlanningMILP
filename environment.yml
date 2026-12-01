@@ -1,0 +1,15 @@
+# The conda environment of the project: `conda env create -f environment.yml`, then `conda activate str_milp`.
+# The packages the code needs are declared in pyproject.toml; the pip step installs the repository in editable mode
+# together with them and the MILP solvers (the `solvers` extra), so nothing is listed twice. Gurobi additionally
+# needs a license (the pip package comes with a size-limited one), SCIP is the free alternative.
+name: str_milp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - pip
+  - pip:
+      - -e .[solvers]
