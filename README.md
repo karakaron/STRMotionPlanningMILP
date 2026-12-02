@@ -31,6 +31,22 @@ python examples/paper_example_replay.py [data_file_name].mat            # plot a
 python examples/paper_example_comparison.py [fila_A].mat [file_B].mat   # produce comparison plots like Figures 2 and 3 of the paper
 ```
 
+## Citation
+
+If you use this code in your research, please cite the paper ([arXiv:2612.02197](https://arxiv.org/abs/2612.02197)):
+
+```bibtex
+@misc{karakai2026spatiotemporally,
+  title         = {Spatiotemporally Robust Motion Planning for {STL} Tasks using Mixed-Integer Linear Programming},
+  author        = {Karakai, Aron and Lindemann, Lars},
+  year          = {2026},
+  eprint        = {2612.02197},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.SY},
+  url           = {https://arxiv.org/abs/2612.02197}
+}
+```
+
 ## Acknowledgments
 
 Funded by the European Union (ERC, SPAROTICS, 101301781). Views and opinions expressed are however those of the authors only and do not necessarily reflect those of the European Union or the European Research Council. Neither the European Union nor the granting authority can be held responsible for them.
